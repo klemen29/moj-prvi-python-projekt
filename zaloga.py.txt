@@ -1,0 +1,24 @@
+import random
+
+
+# 1. Funkcija, ki preveri stanje (simuliramo z naključnimi števili)
+def preveri_stanje(artikel)
+    stanje = random.randint(0, 10)  # Naključno stanje med 0 in 10
+    return stanje
+
+
+# 2. Seznam artiklov (tvoj inventar)
+inventar = [Prenosnik, Monitor, Tipkovnica, Miška, Slušalke]
+
+print(--- POROČILO O ZALOGI ---)
+
+# 3. Zanka, ki gre skozi vse artikle
+for predmet in inventar
+    zaloga = preveri_stanje(predmet)
+
+    if zaloga  3
+        status = Nizka zaloga! Naroči takoj.
+    else
+        status = Zaloga je zadostna.
+
+    print(fArtikel {predmet10}  Stanje {zaloga}  Status {status})
